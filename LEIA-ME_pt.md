@@ -8,7 +8,25 @@ Cresci jogando os Tag Force e o Link Evolution, e jogando o Master Duel offline 
 
 Feito para o **Master Duel 2.9.0** e o **YgoMaster 1.81**.
 
-**Download: [YuGiOh_ChroniclesOfTheEras_v1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.0/YuGiOh_ChroniclesOfTheEras_v1.zip)** (1,1 GB)
+**Download: [YuGiOh_ChroniclesOfTheEras_v1.1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.1/YuGiOh_ChroniclesOfTheEras_v1.1.zip)** (1,1 GB)
+
+## Novidades da versão 1.1
+
+- **Cenas do anime traduzidas**: as cenas originais do Link Evolution (cerca de 5.000 falas) agora aparecem em português nas sagas do anime, e os botões das cenas viraram "Avançar" e "Pular".
+- **Retratos animados nas cenas**: quem fala dá um pulinho e vem para a frente, os retratos "respiram", tremem nas expressões de raiva ou susto, e quem não está falando escurece.
+- **Sagas maiores**: o GX agora segue o anime (Academia de Duelos, Cavaleiros das Sombras, Sociedade da Luz, Outra Dimensão e Escuridão), e os portões do Tag Force foram para Desafios. Também entraram os arcos que o Link Evolution pula: Mundo Virtual (Noah e os Cinco Grandes), Grand Championship, Mundo da Memória e os três filmes. Ao todo são 255 capítulos nas sagas.
+- **SEVENS e Go Rush!! (versão temática)**: 17 duelos, com Yuga contra Romin, Gavin, Roa, Nail, Tiger, Asana, Otes, Yuro, The Lukeman e Luke, e depois Yudias contra Yuhi, Maddox, Zuwijo, Yuamu e Otes. O Master Duel não tem as regras do Duelo Rush, então esses duelos usam as regras normais e decks de cartas normais no estilo de cada personagem.
+- **Modos Especiais** (bloco à esquerda do Solo):
+  - **Momentos do Anime**: situações famosas do anime com regras especiais (pontos de vida, mão inicial e cartas já em campo), como o Exodia do Coração das Cartas e a Formatura com o Cyber End.
+  - **Saga do Dia**: um duelo das sagas sorteado por dia, com prêmio de primeira vitória todo dia.
+- **Progresso das Eras** (primeiro portão de Histórias): um painel com todas as séries, cada saga e cada lista de desafios, com barras de capítulos concluídos.
+- **Missões novas**: "Conquistas" (vencer o chefe de cada saga com o seu próprio deck, terminar uma saga sem perder) e "Linha do Tempo" (25/50/100% de cada série).
+- **Mais ícones de perfil**: quase todos os oponentes agora mostram a própria imagem no duelo.
+- Ajustes menores: nomes das sagas em português, rostos do mapa refeitos, abas do deck "Emprestado" / "Próprio".
+
+As novidades estão só em **português**; a versão em inglês (`DataTF1_EN`) continua igual à 1.0. Se você já jogava a 1.0, alguns capítulos mudaram de lugar, então o progresso de algumas sagas pode não bater (o save funciona normalmente).
+
+**Como atualizar**: baixe o zip da 1.1 e extraia por cima da pasta `YgoMaster`, como na primeira instalação (ou rode de novo o instalador de um comando). O save fica em `DataTF1\Players` e não é apagado.
 
 =========================================================================
 
@@ -92,7 +110,7 @@ Português do Brasil e inglês, cada um com o seu save, então dá para jogar os
 **Como instalar**
 
 1. Instale o YgoMaster normalmente: https://github.com/pixeltris/YgoMaster (baixe o [YgoMaster-v1.81.zip](https://github.com/pixeltris/YgoMaster/releases/download/v1.81/YgoMaster-v1.81.zip) e coloque a pasta `YgoMaster` dentro da pasta do Master Duel). Confira se o YgoMaster funciona antes de instalar o mod.
-2. Baixe o [YuGiOh_ChroniclesOfTheEras_v1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.0/YuGiOh_ChroniclesOfTheEras_v1.zip).
+2. Baixe o [YuGiOh_ChroniclesOfTheEras_v1.1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.1/YuGiOh_ChroniclesOfTheEras_v1.1.zip).
 3. Extraia **dentro da pasta `YgoMaster`**, substituindo os arquivos quando ele perguntar.
 4. Clique duas vezes em `Jogar - Yu-Gi-Oh! Crônicas das Eras.cmd` (ou `Play - Yu-Gi-Oh! Chronicles of the Eras (English).cmd` para inglês).
 

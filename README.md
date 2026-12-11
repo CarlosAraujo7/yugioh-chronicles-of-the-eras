@@ -8,7 +8,9 @@ I grew up playing the Tag Force games and Link Evolution, and while playing Mast
 
 Made for **Master Duel 2.9.0** and **YgoMaster 1.81**.
 
-**Download: [YuGiOh_ChroniclesOfTheEras_v1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.0/YuGiOh_ChroniclesOfTheEras_v1.zip)** (1.1 GB)
+**Download: [YuGiOh_ChroniclesOfTheEras_v1.1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.1/YuGiOh_ChroniclesOfTheEras_v1.1.zip)** (1.1 GB)
+
+**Version 1.1** adds translated anime scenes, bigger sagas (GX following the anime, Virtual World, Grand Championship, Memory World, the movies), themed SEVENS/Go Rush!! duels, Special Modes (Anime Moments, Saga of the Day), an "Eras Progress" panel and new missions. For now these additions are in **Portuguese only**; the English data (`DataTF1_EN`) is still the 1.0 one. Details: [LEIA-ME_pt.md](LEIA-ME_pt.md).
 
 =========================================================================
 
@@ -96,7 +98,7 @@ English and Brazilian Portuguese, each with its own save, so you can play both.
 **Installation Instructions**
 
 1. Install YgoMaster as always: https://github.com/pixeltris/YgoMaster (download [YgoMaster-v1.81.zip](https://github.com/pixeltris/YgoMaster/releases/download/v1.81/YgoMaster-v1.81.zip) and put the `YgoMaster` folder inside the Master Duel folder). Make sure YgoMaster works before installing the mod.
-2. Download [YuGiOh_ChroniclesOfTheEras_v1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.0/YuGiOh_ChroniclesOfTheEras_v1.zip).
+2. Download [YuGiOh_ChroniclesOfTheEras_v1.1.zip](https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.1/YuGiOh_ChroniclesOfTheEras_v1.1.zip).
 3. Extract it **inside the `YgoMaster` folder**, replacing the files when asked.
 4. Double-click `Play - Yu-Gi-Oh! Chronicles of the Eras (English).cmd` (or `Jogar - Yu-Gi-Oh! Crônicas das Eras.cmd` for Portuguese).
 

@@ -5,7 +5,7 @@ $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"   # makes Invoke-WebRequest much faster
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$ModUrl = "https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.0/YuGiOh_ChroniclesOfTheEras_v1.zip"
+$ModUrl = "https://github.com/CarlosAraujo7/yugioh-chronicles-of-the-eras/releases/download/v1.1/YuGiOh_ChroniclesOfTheEras_v1.1.zip"
 $YgoMasterUrl = "https://github.com/pixeltris/YgoMaster/releases/download/v1.81/YgoMaster-v1.81.zip"
 
 # 1. Find Master Duel
